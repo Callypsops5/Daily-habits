@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Outfit', sans-serif;
+  --font-serif: 'DM Serif Display', serif;
+
+  --color-background: #F9F9F6;
+  --color-foreground: #18181A;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #18181A;
+  --color-primary: #7C5CFC;
+  --color-primary-foreground: #FFFFFF;
+  --color-secondary: #EEE9FF;
+  --color-secondary-foreground: #5B3FD9;
+  --color-muted: #F3F3EF;
+  --color-muted-foreground: #8C8C85;
+  --color-accent: #FF6B35;
+  --color-accent-foreground: #FFFFFF;
+  --color-border: #E6E6E0;
+  --color-ring: #7C5CFC;
+
+  --radius-xl: 14px;
+  --radius-2xl: 20px;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: #F9F9F6;
+  color: #18181A;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  scrollbar-width: none;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+}
